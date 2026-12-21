@@ -1,0 +1,4 @@
+langchain-openai==1.8.5
+langchain-core==1.8.5
+openai>=2.0
+Pillow>=10.0

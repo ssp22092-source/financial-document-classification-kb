@@ -1,0 +1,4 @@
+# 任务16依赖（基于 task11_venv，Python 3.12.10）
+mcp>=1.28,<2
+httpx
+pydantic

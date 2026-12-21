@@ -1,0 +1,7 @@
+openai>=1.0
+requests>=2.32
+Pillow>=10.0
+
+# SGLang 安装在 WSL Ubuntu 的独立虚拟环境中，由
+# launch_sglang_ubuntu.sh 自动完成，不安装到 Windows Python。
+# BGE-M3 与 Chroma 数据沿用任务13/14的本地 RAG 环境。

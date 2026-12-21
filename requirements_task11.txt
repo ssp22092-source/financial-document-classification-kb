@@ -1,0 +1,7 @@
+chromadb==1.5.9
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+numpy>=1.26
+torch>=2.0
+transformers>=4.33
+Pillow>=10.0
